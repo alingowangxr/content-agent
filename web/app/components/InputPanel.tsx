@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Button, Input } from "antd";
 import { theme } from "../theme";
-import { WechatIcon, XiaohongshuIcon, ZhihuIcon } from "./PlatformIcons";
+import { WechatIcon, XiaohongshuIcon, ZhihuIcon, FacebookIcon } from "./PlatformIcons";
 import type { Platform } from "../page";
 
 const { TextArea } = Input;
@@ -57,12 +57,14 @@ const PLATFORM_DEFAULT_STYLES: Record<Platform, string> = {
   wechat: "warm",
   xiaohongshu: "fresh",
   zhihu: "minimal",
+  facebook: "bold",
 };
 
 const PLATFORMS: { value: Platform; label: string; desc: string; icon: React.ReactNode; brandColor: string }[] = [
   { value: "wechat", label: "公众号", desc: "深度长文", icon: <WechatIcon size={18} />, brandColor: "#07c160" },
   { value: "xiaohongshu", label: "小红书", desc: "种草笔记", icon: <XiaohongshuIcon size={18} />, brandColor: "#fe2c55" },
   { value: "zhihu", label: "知乎", desc: "专业问答", icon: <ZhihuIcon size={18} />, brandColor: "#0066ff" },
+  { value: "facebook", label: "Facebook", desc: "社交帖子", icon: <FacebookIcon size={18} />, brandColor: "#1877F2" },
 ];
 
 interface Props {

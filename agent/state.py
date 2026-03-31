@@ -1,7 +1,7 @@
 from typing import TypedDict, Literal, NotRequired
 
 # 支持的平台类型
-Platform = Literal["wechat", "xiaohongshu", "zhihu"]
+Platform = Literal["wechat", "xiaohongshu", "zhihu", "facebook"]
 
 
 class AgentState(TypedDict):

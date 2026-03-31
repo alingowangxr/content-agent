@@ -9,7 +9,7 @@ import { TopicList } from "./components/TopicList";
 import { SettingsModal } from "./components/SettingsModal";
 import { theme } from "./theme";
 
-export type Platform = "wechat" | "xiaohongshu" | "zhihu";
+export type Platform = "wechat" | "xiaohongshu" | "zhihu" | "facebook";
 
 export interface AgentEvent {
   node: string;

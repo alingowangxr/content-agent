@@ -115,6 +115,7 @@ PLATFORM_STYLES: dict[str, str] = {
     "wechat": "warm",
     "xiaohongshu": "fresh",
     "zhihu": "minimal",
+    "facebook": "bold",
 }
 
 
