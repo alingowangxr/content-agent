@@ -10,12 +10,14 @@ const PLATFORM_LABELS: Record<string, string> = {
   wechat: "公众号",
   xiaohongshu: "小红书",
   zhihu: "知乎",
+  facebook: "Facebook",
 };
 
 const PLATFORM_COLORS: Record<string, string> = {
   wechat: "#07c160",
   xiaohongshu: "#fe2c55",
   zhihu: "#0066ff",
+  facebook: "#1877F2",
 };
 
 interface TopicItem {
